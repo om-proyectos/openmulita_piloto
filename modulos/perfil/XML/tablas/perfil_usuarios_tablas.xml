@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<idioma>
+	<perfil>
+		<usuarios>
+			<tablas idioma='es'>
+				<usuariosListarHistorial>
+					<titulos>
+						<historial>Historial del Usuario</historial>
+					</titulos>
+					<columnas>
+						<idRegistro>N&#186;</idRegistro>
+						<tipoEdicion>Tipo Edicion</tipoEdicion>
+						<fecha>fecha Edicion</fecha>
+						<usuario>usuario Edito</usuario>
+						<valores>motivo</valores>
+						<ficha>Ficha</ficha>
+					</columnas>				
+					<botones>
+						<ficha>Ficha</ficha>
+					</botones>
+				</usuariosListarHistorial>
+				<usuariosListarAsociacionCategorias>
+					<titulos>
+						<titulo>Asociacion categoria</titulo>
+					</titulos>
+					<modals>
+						<activar>Activar Asociacion</activar>
+						<desactivar>Desactivar Asociacion</desactivar>
+					</modals>
+					<columnas>
+						<idRegistro>N&#186;</idRegistro>
+						<categoria>Nombre Categorai</categoria>
+						<usuario>Usuario</usuario>
+						<motivo>Motivo</motivo>
+						<estado>Estado</estado>
+						<ficha>innecesario</ficha>
+						<accion>Acciones</accion>
+					</columnas>				
+					<botones>
+						<ficha>Ficha</ficha>
+						<activar>Activar</activar>
+						<desactivar>Desactivar</desactivar>
+					</botones>
+					<extras>
+						<ficha></ficha>
+						<accionActivar>asociacionCategoriaActivar</accionActivar>
+						<accionDesactivar>asociacionCategoriaDesactivar</accionDesactivar>
+					</extras>
+				</usuariosListarAsociacionCategorias>
+				<usuariosListarPermisos>
+					<titulos>
+						<titulo>Permisos</titulo>
+					</titulos>
+					<modals>
+						<activar>Activar Permiso</activar>
+						<desactivar>Desactivar Permiso</desactivar>
+					</modals>	
+					<columnas>
+						<idRegistro>N&#186;</idRegistro>
+						<modulos>Categoria</modulos>
+						<gestiones>usuario</gestiones>
+						<acciones>Acciones</acciones>
+						<estado>Estado</estado>
+						<ficha>Ficha</ficha>
+						<accion>Acci&#243;n</accion>
+					</columnas>				
+					<botones>
+						<ficha>Ficha</ficha>
+						<activar>Activar</activar>
+						<desactivar>Desactivar</desactivar>
+					</botones>
+					<extras>
+						<ficha></ficha>
+						<accionActivar>permisosActivar</accionActivar>
+						<accionDesactivar>permisosDesactivar</accionDesactivar>
+					</extras>
+				</usuariosListarPermisos>
+				<usuariosTransaccionesListar>
+					<titulos>
+						<titulo>Listado de Transacciones</titulo>
+						<cambioEstado>Cambio de estado</cambioEstado>
+					</titulos>
+					<modals>
+						<activar>Activar Usuario</activar>
+						<desactivar>Desactivar Usuario</desactivar>
+						<borrar>Borrar registro login</borrar>
+					</modals>	
+					<columnas>
+						<idRegistro>N&#186;</idRegistro>
+						<usuario>Usuario</usuario>
+						<modulo>Modulo</modulo>
+						<gestion>Gestion</gestion>
+						<accion>Accion</accion>
+						<estado>Estado</estado>
+						<ficha>Ficha</ficha>
+						<acciones>Acciones</acciones>
+					</columnas>	
+					<campos>
+						<clave>Clave</clave>
+						<motivo>Motivo</motivo>
+						<usuarios>Usuarios</usuarios>
+						<tipos>Tipos</tipos>
+						<fecha>Fecha</fecha>
+						<horas>Horas</horas>
+						<minutos>Minutos</minutos>
+					</campos>					
+					<botones>
+						<ficha>Ficha</ficha>
+						<noHabilitado>No habilitado</noHabilitado>
+					</botones>
+					<mensajes>
+						<motivoMensaje>El motivo tiene que tener un minimo de 10 caracteres y un maximo de 150</motivoMensaje>
+						<motivoAlerta>El motivo no cumple con los requerimientos</motivoAlerta>
+						<campoRequerido>Este campo es requerido</campoRequerido>
+					</mensajes>
+				</usuariosTransaccionesListar>
+			</tablas>	
+		</usuarios>
+	</perfil>
+</idioma>

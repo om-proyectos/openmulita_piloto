@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<idioma>
+	<integraciones>
+		<formularios idioma='es'>
+			<titulos> 		
+				<acciones>Acciones</acciones>		
+				<accionesListar>Acciones Listar</accionesListar>
+				<activarGestion>Activar Gestion</activarGestion>
+				<activarModulo>Activar Modulo</activarModulo>	
+				<categorias>Categor&#237;as</categorias>
+				<desactivarGestion>Desactivar Gestion</desactivarGestion>	
+				<desactivarModulo>Desactivar Modulo</desactivarModulo>		
+				<fichaAcciones>Ficha acci&#243;n N&#186;</fichaAcciones>
+				<fichaCategoria>Ficha Categor&#237;a N&#186;</fichaCategoria>
+				<fichaGestion>Ficha Gestion N&#186; </fichaGestion>
+				<fichaHistorial>Ficha Historial N&#186; </fichaHistorial>
+				<fichaModulo>Ficha Modulo N&#186; </fichaModulo>
+				<fichaUsuario>Ficha Usuario N&#186; </fichaUsuario>
+				<gestiones>Gestiones</gestiones>
+				<ingresarCategoria>Ingresar Categor&#237;as</ingresarCategoria>
+				<ingresarUsuario>Ingresar Usuario</ingresarUsuario>	
+				<listadoModulos>Listado Modulos</listadoModulos>		
+				<listadoTransacciones>listado Transacciones</listadoTransacciones>
+				<permisos>Permisos</permisos>
+				<permisosUsuarios>Permisos Usuarios</permisosUsuarios>
+				<permisosCategorias>Permisos Categor&#237;as</permisosCategorias>	
+				<usuarios>Usuarios</usuarios>				
+			</titulos>
+			<pestanias>    
+				<acciones>Acciones</acciones>
+				<categorias>Categor&#237;as</categorias>
+				<detalles>Detalles</detalles>
+				<login>Login</login>
+				<historial>Historial</historial>
+				<gestiones>Gestiones</gestiones>
+				<permisos>Permisos</permisos>
+				<permisosUsuarios>Permisos Usuarios</permisosUsuarios>
+				<permisosCategorias>Permisos Categor&#237;as</permisosCategorias>
+				<transacciones>Transacciones</transacciones>                
+				<usuarios>Usuarios</usuarios>
+			</pestanias>
+			<subMenusTitulos>
+				<acciones>Acciones</acciones>				
+				<asociacionCategoria>Tabla asociaci&#243;n categor&#237;as</asociacionCategoria>
+				<datos>Datos</datos>					
+				<historial>Historial</historial>	
+				<gestiones>Gestiones</gestiones>	
+				<transacciones>Transacciones</transacciones>
+			</subMenusTitulos>		
+			<modals>
+				<activarAccion>Activar Accion</activarAccion>
+				<activarCategoria>Activar Categor&#237;a</activarCategoria>
+				<activarGestion>Activar Gestion</activarGestion>
+				<activarModulo>Activar Modulo</activarModulo>
+				<activarPermiso>Activar Permiso</activarPermiso>
+				<activarUsuario>Activar Usuario</activarUsuario>
+				<agregarUsuario>Agregar Usuario</agregarUsuario>
+				<borrarCategoria>Borrar Categor&#237;a</borrarCategoria>
+				<borrarUsuario>Borrar Usuario</borrarUsuario>
+				<desactivarAccion>Desactivar Accion</desactivarAccion>
+				<desactivarCategoria>Desactivar Categor&#237;a</desactivarCategoria>
+				<desactivarGestion>Desactivar Gestion</desactivarGestion>
+				<desactivarModulo>Desactivar Modulo</desactivarModulo>
+				<desactivarPermiso>Desactivar Permiso</desactivarPermiso>
+				<desactivarUsuario>Desactivar Usuario</desactivarUsuario>
+				<ingresarCategoria>Ingresar Categor&#237;as</ingresarCategoria>
+				<ingresarPermiso>Ingresar Permiso</ingresarPermiso>
+				<ingresarUsuario>Ingresar Usuario</ingresarUsuario>
+				<modificarCategoria>Modificar Categor&#237;a</modificarCategoria>
+				<modificarUsuario>Modificar Usuario</modificarUsuario>
+				<reactivarCategoria>Reactivar Categor&#237;a</reactivarCategoria>
+				<reactivarUsuario>Reactivar Usuario</reactivarUsuario>
+				<restablecerClave>Restablecer Clave</restablecerClave>
+			</modals>
+			<campos>	
+				<acciones>Acciones</acciones>
+				<categorias>Categor&#237;as</categorias>
+				<clave>Clave</clave>
+				<confirmacion>Confirmaci&#243;n</confirmacion>
+				<descripcion>Descripcion</descripcion>
+				<estado>Estado</estado>
+				<fechaEdicion>Fecha de Edicion</fechaEdicion>
+				<ficha>Ficha</ficha>
+				<gestion>Gesti&#243;n</gestion>
+				<gestiones>Gestiones</gestiones>				
+				<id>id</id>
+				<idRegistro>id</idRegistro>
+				<imagen>Imagen</imagen>
+				<mail>Mail</mail>
+				<modulo>Modulo</modulo>
+				<modulos>Modulos</modulos>
+				<motivo>Motivo</motivo>
+				<nombre>Nombre</nombre>
+				<nombreUsuario>Usuario Edito</nombreUsuario>
+				<parametros>Parametros</parametros>
+				<permisos>Permisos</permisos>	
+				<tipoEdicion>Tipo Edicion</tipoEdicion>
+				<usuarios>Usuarios</usuarios>	
+				<valores>valores</valores>
+			</campos>
+			<botones>
+				<aceptar>Aceptar</aceptar>
+				<activar>Activar</activar>
+				<activarVarios>Activar Varios</activarVarios>
+				<atras>Atr&#225;s</atras>
+				<borrar>Borrar</borrar>
+				<dashboard>Dashboard</dashboard>
+				<desactivar>Desactivar</desactivar>
+				<desactivarVarios>Desactivar Varios</desactivarVarios>
+				<ficha>Ficha</ficha>
+				<gestiones>Ir Gestion</gestiones>
+				<ingresar>Ingresar</ingresar>
+				<lista>lista</lista>
+				<listaAcciones>Lista Acciones</listaAcciones>
+				<listaGestiones>Lista Gestiones</listaGestiones>
+				<listaModulos>Lista M&#243;dulos</listaModulos>
+				<listaUsuario>Lista Usuario</listaUsuario>
+				<modificar>Modificar</modificar>
+				<modulos>Ir M&#243;dulo</modulos>
+				<reactivar>Reactivar</reactivar>
+				<resetearClave>Resetear Clave</resetearClave>
+			</botones>
+			<mensajes>
+				<areaMensaje>El texto tiene que tener un minimo de 10 caracteres y un maximo de 150</areaMensaje>
+				<motivoMensaje>El motivo tiene que tener un m&#237;nimo de 10 caracteres y un m&#225;ximo de 150</motivoMensaje>
+				<motivoAlerta>El motivo no cumple con los requerimientos</motivoAlerta>
+				<campoRequerido>Este campo es requerido</campoRequerido>
+			</mensajes>
+		</formularios>
+		<formularios idioma='en'>
+			<titulos> 
+				<ficha>Module tab N&#186; </ficha>
+			</titulos>
+			<campos>
+				<nombre>Name</nombre>
+				<descripcion>Description</descripcion>
+				<estado>Estate</estado>
+				<motivo>Reason</motivo>
+				<tipoEdicion>Tipo Edicion</tipoEdicion>
+				<fechaEdicion>Fecha de Edicion</fechaEdicion>
+				<nombreUsuario>Nombre</nombreUsuario>
+			</campos>
+			<botones>
+				<activar>Enabled</activar>
+				<desactivar>Disabled</desactivar>
+			</botones>	
+		</formularios>
+	</integraciones>
+</idioma>
